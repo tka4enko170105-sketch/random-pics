@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Random Redirect</title>
+</head>
+<body>
+  <script>
+    // Генерируем список pic1.jpg ... pic10.jpg
+    const images = [];
+    for (let i = 1; i <= 10; i++) {
+      images.push(`img/pic${i}.jpg`);
+    }
+
+    const randIndex = Math.floor(Math.random() * images.length);
+    window.location.href = images[randIndex];
+  </script>
+</body>
+</html>
